@@ -6,7 +6,12 @@
 
 <p align="center">
   <strong>A fast, native SSH client and terminal for iPhone, iPad and Mac.</strong><br>
-  Free and open source. Servers sync over iCloud, secrets stay in the Keychain, nothing phones home.
+  A free, open-source alternative to Termius. Servers sync over iCloud, secrets stay in the Keychain, nothing phones home.
+</p>
+
+<p align="center">
+  <a href="https://apps.apple.com/app/id6839424646"><img alt="Download on the App Store" src="https://img.shields.io/badge/App%20Store-Download-0D96F6?logo=apple&logoColor=white"></a>
+  <a href="https://github.com/ahmadrezaei/tilde-ssh/releases/latest"><img alt="Mac direct download" src="https://img.shields.io/badge/Mac-Direct%20download-black?logo=apple&logoColor=white"></a>
 </p>
 
 <p align="center">
@@ -19,7 +24,20 @@
 
 Tilde is an **SSH client** and **terminal** built for the people who get paged: SREs, sysadmins, homelab tinkerers and anyone who has typed `cd ~` today. It runs natively on **iPhone**, **iPad** and **Mac**, syncs your server list with **iCloud sync**, and keeps passwords and keys in iCloud Keychain, which is end-to-end encrypted. There is no account to create and no analytics.
 
-> **Status:** version 1.0. Everything listed under Features is implemented and covered by the test suite. The [roadmap](#roadmap) lists what is not in 1.0 yet (port forwarding, SFTP, Mosh and two-factor prompts among them).
+> **Status:** version 1.1, [on the App Store](https://apps.apple.com/app/id6839424646) for iPhone and iPad (the Mac App Store version is in review). Everything listed under Features is implemented and covered by the test suite. The [roadmap](#roadmap) lists what is not in yet (port forwarding, SFTP, Mosh and two-factor prompts among them).
+
+### A Termius alternative
+
+Looking for a free, open-source alternative to Termius on iPhone, iPad and Mac? Tilde covers the everyday SSH workflow:
+
+- **Free, with no in-app purchases or subscription.** Every feature is included.
+- **Open source** under Apache-2.0, so you can read, audit and build the code yourself.
+- **No account.** Your server list syncs through your own iCloud (a private CloudKit database), not a vendor's cloud.
+- **Secrets stay in iCloud Keychain**, end-to-end encrypted, and never touch CloudKit, logs or analytics.
+- **No analytics or tracking**, and no network calls except the SSH connections you start.
+- **Native SwiftUI** on iPhone, iPad and Mac, with a custom SSH keyboard on iOS and a real Mac app on macOS.
+
+Termius does more today, including SFTP, port forwarding and Android, Windows and Linux clients. Tilde focuses on a fast, private SSH terminal for Apple devices; the [roadmap](#roadmap) lists what is coming. Termius is a trademark of its owner, and Tilde is not affiliated with it.
 
 <p align="center">
   <img src="design/screenshots/iphone-terminal.png" alt="Tilde on iPhone: a terminal session on a production server with the SSH key bar above the keyboard" width="260">
@@ -68,9 +86,9 @@ The screenshots use demo servers (`prod-api-01`, `db-primary` and so on) and a m
 
 **Mac (direct download):** grab [Tilde-1.1.0-macOS.zip](https://github.com/ahmadrezaei/tilde-ssh/releases/latest) from the latest release, unzip it and drag Tilde to Applications. It's signed with a Developer ID and notarized by Apple. Requires macOS 26 or later.
 
-**App Store:** _link coming soon_ (`https://apps.apple.com/app/id0000000000`). Free, no in-app purchases.
+**iPhone and iPad (App Store):** [Tilde – SSH Client & Terminal](https://apps.apple.com/app/id6839424646). Free, no in-app purchases. Requires iOS / iPadOS 26 or later.
 
-**TestFlight:** _link coming soon_.
+**Mac App Store:** in review; until it is live, use the direct download above.
 
 ### Build from source
 
