@@ -31,7 +31,7 @@ let package = Package(
     dependencies: [
         // Pinned exactly. Citadel 0.12.1 == commit ae8562f (the revision verified in the design spec).
         .package(url: "https://github.com/orlandos-nl/Citadel.git", exact: "0.12.1"),
-        .package(url: "https://github.com/migueldeicaza/SwiftTerm.git", exact: "1.99.4"),
+        .package(url: "https://github.com/migueldeicaza/SwiftTerm.git", exact: "1.99.5"),
     ],
     targets: [
         // MARK: Leaves
